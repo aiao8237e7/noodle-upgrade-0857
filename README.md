@@ -1,8 +1,9 @@
 # One Soft Egg, Restaurant-Grade Ramen
 
 One mouth-watering sentence describing the single best real-world upgrade
-turning a packet of instant noodles into a restaurant-grade bowl: a soft
-egg whose runny golden yolk melts into the broth.
+turning a packet of instant noodles into a restaurant-grade bowl: a jammy
+soft-boiled egg whose golden yolk spills into the broth, making it rich and
+velvety.
 
 ## Run
 
